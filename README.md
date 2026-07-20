@@ -10,7 +10,7 @@ botones. Sin base de datos, sin panel: un archivo JSON y un token.*
 
 **[English](#english) · [Español](#español)**
 
-<!-- Add a screenshot here: ![board](docs/board.png) -->
+![The board in Discord: cards with status, priority, category, lead and helpers, each with its own Take button, plus the action row below.](docs/board.png)
 
 ---
 
