@@ -215,4 +215,4 @@ puede agregar tareas, así que **exponelo solo detrás de HTTPS** y rotalo si se
 ## License
 
 MIT. Built from the project board that runs on the
-[MineWave](https://mine.w4ve.xyz) Minecraft SMP.
+[MineWave](https://discord.gg/keyy8As) Minecraft SMP.
