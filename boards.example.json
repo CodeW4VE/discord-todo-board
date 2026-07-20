@@ -1,0 +1,14 @@
+{
+  "build": {
+    "title": "🏗️  Build Projects",
+    "color": "0xE0533D",
+    "blurb": "Stuff that needs building. Grab one with 🙋 Take and get to work. Anyone can drop a new project with the Add button below.",
+    "channel_id": 111111111111111111
+  },
+  "deco": {
+    "title": "🎨  Decoration Projects",
+    "color": "0xC792EA",
+    "blurb": "Builds that need decorating. Grab one with 🙋 Take and give it some style.",
+    "channel_id": 222222222222222222
+  }
+}

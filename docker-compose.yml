@@ -1,0 +1,12 @@
+services:
+  board:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/data
+      # Uncomment if you use a multi-board config file:
+      # - ./boards.json:/app/boards.json:ro
+    # Only needed if you enable the optional webhook:
+    # ports:
+    #   - "8099:8099"
